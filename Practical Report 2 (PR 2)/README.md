@@ -51,7 +51,7 @@ The dashboard helps users explore business data, compare performance across diff
 
 ### 1. Sales Overview
 
-> 📸 
+> 📸 Add your actual Sales Overview dashboard screenshot at `images/sales_overview.png`.
 
 ![Sales Overview Dashboard](images/sales_overview.png)
 
@@ -65,7 +65,7 @@ The dashboard helps users explore business data, compare performance across diff
 
 ### 2. Product Analysis
 
-> 📸
+> 📸 Add your actual Product Analysis dashboard screenshot at `images/product_analysis.png`.
 
 ![Product Analysis Dashboard](images/product_analysis.png)
 
